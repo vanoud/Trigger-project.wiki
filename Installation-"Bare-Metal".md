@@ -1,11 +1,11 @@
 Cette méthode fonctionne sur Linux ou sur une machine Windows.
 
-## Pré-requis
+# Pré-requis
 * git
 * Python >=3.9
 * Python Virtualenv
 
-## Installation
+# Installation
 
 * Cloner le dépôt :
 ```
