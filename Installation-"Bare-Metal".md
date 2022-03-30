@@ -1,6 +1,9 @@
 Cette méthode fonctionne sur Linux ou sur une machine Windows.
 
-**Pré-requis : git, Python >=3.9, Python Virtualenv**
+## Pré-requis
+* git
+* Python >=3.9
+* Python Virtualenv
 
 ## Installation
 
@@ -33,7 +36,7 @@ pip install -r requirements.txt
 venv\Scripts\activate
 ```
 
-* Lancer flask:
+* Lancer flask :
 ```
 flask run
 ```
