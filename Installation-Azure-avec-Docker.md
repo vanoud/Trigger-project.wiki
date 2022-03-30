@@ -1,7 +1,6 @@
-# Déploiement sur Azure avec Docker
-
 ## Pré-requis
 
+* git
 * Docker Desktop installé.
 * Compte Docker Hub créé.
 * Compte Azure avec droits de création de Groupe de Ressources.
