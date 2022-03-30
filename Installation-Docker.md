@@ -1,10 +1,11 @@
 ## Pré-requis
 
+* git
 * Docker Desktop installé.
 * Compte Docker Hub créé.
 * Visual Studio Code : facultatif, mais ce manuel assume son utilisation.
 
-## Préparation du projet pour déploiement
+## Installation
 
 * Dans un Terminal, depuis le répertoire dédié au projet, récupérer le code depuis son dépôt GitHub :
 ```
@@ -22,7 +23,7 @@ docker build -t trigger-projet .
 ```
 docker run -i -p 5000:5000 trigger-projet
 ```
-* Ouvrir un navigateur internet et pointer sur [[http://127.0.0.1:5000/signup]] .
+* Ouvrir un navigateur internet et pointer sur [[http://127.0.0.1:5000/signup]].
 * Créer un compte.
 * Puis créer une chatroom depuis la page [[http://localhost:5000/create-room]] en renseignant bien son Nom, utilisateurs et thème. Par exemple :
   * Nom : pour ou contre
