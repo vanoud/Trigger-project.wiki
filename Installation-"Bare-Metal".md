@@ -27,7 +27,7 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## Pour lancer le projet
+# Pour lancer le projet
 
 * Se placer dans le répertoire du projet
 
