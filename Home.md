@@ -12,7 +12,7 @@ Trigger est un projet réalisé dans le cadre de la formation Admin Production C
 * Description fonctionnelle du projet
 
 ## Méthodes d'installation
-* "Bare Metal"
+* [["Bare Metal"|Installation-"Bare Metal"]]
 * Docker
 * Azure
 * Azure avec Terraform
