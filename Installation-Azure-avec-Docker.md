@@ -1,4 +1,4 @@
-## Pré-requis
+# Pré-requis
 
 * git
 * Docker Desktop installé.
@@ -6,7 +6,7 @@
 * Compte Azure avec droits de création de Groupe de Ressources.
 * Visual Studio Code : facultatif, mais ce manuel assume son utilisation.
 
-## Préparation du projet pour déploiement
+# Préparation du projet pour déploiement
 
 * Dans un Terminal, depuis le répertoire dédié au projet, récupérer le code depuis son dépôt GitHub :
 ```
@@ -54,7 +54,7 @@ docker login
   docker push [docker_username]/trigger-projet:V1.0
   ```
 
-## Déployer sur Azure
+# Déployer sur Azure
 
 * Depuis un navigateur internet :
   * Se rendre sur [[https://portal.azure.com/]].
