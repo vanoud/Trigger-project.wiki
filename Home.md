@@ -6,12 +6,12 @@ Le projet a été créé par Florent, Marco, Piero & Wallid.
 
 Trigger est un projet réalisé dans le cadre de la formation Admin Production Cloud dispensée par [m2i Formation](https://www.m2iformation.fr/) & [Semifir](https://www.linkedin.com/company/semifir/) entre décembre 2021 et mai 2022.
 
-## En apprendre plus sur le projet
+# En apprendre plus sur le projet
 * Pitch
 * Description technique du projet
 * Description fonctionnelle du projet
 
-## Méthodes d'installation
+# Méthodes d'installation
 * [["Bare Metal"|Installation-"Bare Metal"]]
 * [[Docker|Installation-Docker]]
 * Azure
