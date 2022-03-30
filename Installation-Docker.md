@@ -1,11 +1,11 @@
-## Pré-requis
+# Pré-requis
 
 * git
 * Docker Desktop installé.
 * Compte Docker Hub créé.
 * Visual Studio Code : facultatif, mais ce manuel assume son utilisation.
 
-## Installation
+# Installation
 
 * Dans un Terminal, depuis le répertoire dédié au projet, récupérer le code depuis son dépôt GitHub :
 ```
