@@ -15,4 +15,4 @@ Les autres branches gardent leurs nom par défaut.
 ```git flow feature start <nomdelafeature>```
 
 ## Rebase ou merge ?
-A déterminer
+REBASE !
