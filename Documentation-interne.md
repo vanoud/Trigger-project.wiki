@@ -43,6 +43,7 @@ git flow init
 * S'assurer d'être sur la branche dev et que celle-ci est à jour en local : 
 ```
 git checkout dev
+git pull
 ```
 * Créer une branche pour la nouvelle fonctionnalité : 
 ```
