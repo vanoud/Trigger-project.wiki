@@ -40,7 +40,7 @@ git flow init
 
 ## Travailler sur une fonctionnalité
 
-* S'assurer d'être sur la branche dev et que celle-ci est à jours en local : 
+* S'assurer d'être sur la branche dev et que celle-ci est à jour en local : 
 ```
 git checkout dev
 ```
