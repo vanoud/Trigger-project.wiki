@@ -48,12 +48,23 @@ git checkout dev
 ```
 git flow feature start <nom_de_la_fonctionnalite>
 ```
-* Travailler de manière habituelle. Commits et Pushes fonctionnent de manière standard.
-* Quand le développement de la fonctionnalité est terminé, qu'elle est prête à être poussée dans dev et que la branche n'est plus utile : 
+* Faire son premier commit sur cette nouvelle branche :
+```
+git commit -m "<nom_de_la_fonctionnalite> init"
+```
+* Le premier push est un peu particulier, vu que l'on créé la branche sur le dépôt distant :
+```
+git push --set-upstream origin feature/<nom_de_la_fonctionnalite>
+```
+* Travailler ensuite comme d'habitude. Commits et Pushes fonctionnent de manière standard.
+
+## Supprimer une branche créée pour une fonctionnalité
+
+* Quand le développement de la fonctionnalité est terminé, qu'elle est prête à être poussée dans dev et que la branche spécialement créée pour la fonctionnalité peut être fermée : 
 ```
 git flow feature finish <nom_de_la_fonctionnalite>
 ```
-* Et pousser ces changements sur le dépôt : 
+* Et pousser ces changements sur le dépôt distant : 
 ```
 git push
 ```
