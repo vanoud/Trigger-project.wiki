@@ -69,6 +69,3 @@ git flow feature finish <nom_de_la_fonctionnalite>
 ```
 git push
 ```
-
-## Rebase ou merge ?
-REBASE !
