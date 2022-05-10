@@ -17,7 +17,7 @@ Trigger est un projet réalisé dans le cadre de la formation Admin Production C
 * [[Azure avec Docker|Installation-Azure-avec-Docker]]
 * [[Azure avec Terraform|Installation-Azure-avec-Terraform]]
 * [[GCP avec Terraform|Installation-GCP-avec-Terraform]]
-* [[Kubernetes avec GCP via GKE (Google Kubernetes Engine)]]
+* Kubernetes avec GCP via GKE (Google Kubernetes Engine) (coming soon!)
 * AWS (coming soon!)
 
 
