@@ -19,6 +19,5 @@ Trigger est un projet réalisé dans le cadre de la formation Admin Production C
 * [[GCP avec Terraform|Installation-GCP-avec-Terraform]]
 * [[Kubernetes avec GCP via GKE (Google Kubernetes Engine)]]
 * AWS (coming soon!)
-* GCP (coming soon!)
 
 
